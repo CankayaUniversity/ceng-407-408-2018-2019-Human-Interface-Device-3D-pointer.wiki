@@ -1,6 +1,6 @@
 ### Project Description
 
-In this article, we will try to find a 3D position on the computer by using the trilateration methodology used in GPS using Arduino. The main topics we work on are the positioning of the sensors for more accurate results, the programming of the trilateration formula and the processing of the data from the Arduino. When the project is finished, we aim to use in many sectors this device.
+In this project, we will try to find a 3D position on the computer by using the trilateration methodology used in GPS using Arduino. The main topics we work on are the positioning of the sensors for more accurate results, the programming of the trilateration formula and the processing of the data from the Arduino. When the project is finished, we aim to use in many sectors this device.
 
 
 
