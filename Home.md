@@ -11,7 +11,7 @@ In this project, we will try to find a 3D position on the computer by using the 
 
 ### This wiki page includes:
 
-* [Project Work Plan](https://docs.google.com/spreadsheets/d/1SC6b165DpLLNHP7oPMC_Qz50Owqk-QKSHiy_jArfHoo/edit#gid=1651171009)
+* [Project Work Plan](https://docs.google.com/spreadsheets/d/1SC6b165DpLLNHP7oPMC_Qz50Owqk-QKSHiy_jArfHoo/edit?usp=sharing)
 * [Literature Review](https://drive.google.com/file/d/1XzWijUugCxIdABcG9i_GZBKDm_QaEh5x/view?ths=true)
 * Software Requirements Specification (SRS)
 * Website
