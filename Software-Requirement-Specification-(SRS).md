@@ -55,4 +55,7 @@ Another important aspect for this project. The measurement must be very accurate
 
 ## 2.3 Functional Requirements 
 ### 2.3.1 
-### 2.3.2     
+--
+
+### 2.3.2    
+-- 
