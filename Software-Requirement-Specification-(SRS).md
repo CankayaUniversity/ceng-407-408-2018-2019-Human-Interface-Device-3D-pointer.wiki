@@ -1,19 +1,35 @@
 1. Introduction 
+
 1.1 Purpose 
+
 1.2 Scope of Project 
+
 1.3 Glossary 
+
 1.4 Overview of the Document
+
 2. Requirements Specification 
+
 2.1 Required Technologies
+
 2.1.1 Trilateration Methodology
+
 2.1.2 Sensors
+
 2.2 Nonfunctional Requirements 
+
 2.2.1 Performance 
+
 2.2.2 Accuracy 
+
 2.2.3 Availability 
+
 2.3 Functional Requirements 
+
 2.3.1 
+
 2.3.2 
+
 
 # 1. Introduction 
 ## 1.1 Purpose 
