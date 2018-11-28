@@ -33,7 +33,9 @@ Algorithm use the distance between the point. In our case points are sensors. Af
 calculated from distances. We try to find direction using intersection between sensors.
 
 ![](https://github.com/CankayaUniversity/ceng-407-408-Human-Interface-Device-3D-pointer/blob/master/src/Capture1.PNG)
-### Figure-1
+
+Figure-1
+
 Figure-1 is sample image about what we are do. The main principle is that first sensors calculate the
 distance between the # object and itself. But we have no direction. Then second sensor to do same
 thing. Then intersection area gives information about the direction. Then second sensor to do same
@@ -41,7 +43,9 @@ thing. In this way, we can decrease the intersection area for ultimate results. 
 sensors increases, we can determine a more exact location.
 
 ![](https://github.com/CankayaUniversity/ceng-407-408-Human-Interface-Device-3D-pointer/blob/master/src/Capture2.PNG)
-### Figure-2
+
+Figure-2
+
 Figure-2 shows the mathematical representation of trilateration formula.
 
 ### 3.2 Sensors
@@ -50,15 +54,19 @@ Firstly, we chose to use the HR-SC04 sensor for project. There are two main reas
 is price of sensors. We want to increase the project’s cost. Second reason is simple to use sensor.
 
 ![](https://github.com/CankayaUniversity/ceng-407-408-Human-Interface-Device-3D-pointer/blob/master/src/Capture3.PNG)
-###Figure-3
+
+Figure-3
+
 In the Figure-3, HC-SR04 sensor is a sample to use but as a result of our research we realized view
 angle is too low than we expect. View angle is about 15 degree that’s means we should use
 approximately 10-12 sensors. If the number of sensors we use increases, it is difficult to
 synchronizing them and we are looking for wider angle sensors. Then we found JSN-SR04T 2.0
 sensor. It has a 75 degree view angle. It is similar to the car distance sensors. Figure-4 is a sample
 image for JSN—SR04T 2.0.
+
 ![](https://github.com/CankayaUniversity/ceng-407-408-Human-Interface-Device-3D-pointer/blob/master/src/Capture4.PNG)
-### Figure-4
+
+Figure-4
 
 ## 4 Main findings
 
