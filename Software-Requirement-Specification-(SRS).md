@@ -20,6 +20,8 @@
 ## 1.1 Purpose 
 This document describes the 3D Human Interface Device (HID). HID finds the 3D position on the computer by using the trilateration methodology used in GPS using Arduino.
 ## 1.2 Scope of Project 
+--
+
 ## 1.3 Glossary
 
 | Term | Definition |
@@ -30,7 +32,8 @@ This document describes the 3D Human Interface Device (HID). HID finds the 3D po
 | | |
 
 ## 1.4 Overview of the Document
-----
+--
+
 # 2. Requirements Specification 
 ## 2.1 Required Technologies
 ### 2.1.1 Trilateration Methodology
