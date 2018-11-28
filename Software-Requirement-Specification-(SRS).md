@@ -12,8 +12,8 @@
       1. Accuracy 
       1. Availability 
    1. Functional Requirements 
-      1. 
-      1.
+      1. --
+      1. --
 
 
 1. # 1. Introduction 
