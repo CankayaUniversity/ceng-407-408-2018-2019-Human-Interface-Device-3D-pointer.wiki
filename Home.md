@@ -14,7 +14,7 @@ In this project, we will try to find a 3D position on the computer by using the 
 * [Project Work Plan](https://docs.google.com/spreadsheets/d/1SC6b165DpLLNHP7oPMC_Qz50Owqk-QKSHiy_jArfHoo/edit?usp=sharing)
 * [Literature Review](https://github.com/CankayaUniversity/ceng-407-408-Human-Interface-Device-3D-pointer/wiki/Literature-Review)
 * [Software Requirements Specification (SRS)](https://github.com/CankayaUniversity/ceng-407-408-Human-Interface-Device-3D-pointer/wiki/Software-Requirement-Specification-(SRS))
-* Website
+* [Website](http://htmlpreview.github.io/?https://github.com/CankayaUniversity/ceng-407-408-Human-Interface-Device-3D-pointer/blob/master/Webpage%20Template/index.html)
 * Software Design Document (SDD)
 * Project Report
 * Project Presentation
