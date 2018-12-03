@@ -17,10 +17,12 @@
 
 
 # 1. Introduction 
+
 ## 1.1 Purpose 
 This document describes the 3D Human Interface Device (HID). HID finds the 3D position on the computer by using the trilateration methodology used in GPS using Arduino.
+
 ## 1.2 Scope of Project 
---
+Nowadays, with the advancement of technology, positioning techniques are used for many fields and many purposes. Today, it is used in scientific and technical studies. Continuously developing technology helps us to use these techniques in many areas. In the classification of sound waves, sound signals in the range of 20KHz-1 GHz are defined as ultrasonic sound. Our sensor and ultrasonic sensors produce ultrasonic sound at 40Khz frequency. It will be analyzed using the trilateration method by measuring how far away it is from the center by using signals that multiply the object surface without having the angle and distance information.
 
 ## 1.3 Glossary
 
