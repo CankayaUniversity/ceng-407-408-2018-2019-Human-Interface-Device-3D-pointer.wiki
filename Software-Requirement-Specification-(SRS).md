@@ -28,10 +28,11 @@ Nowadays, with the advancement of technology, positioning techniques are used fo
 
 | Term | Definition |
 | :--- | :--- |
-| SRS | Software Requirement Speficication |
-| HID | Human Interface Device |
-| IDE | Integrated Development Environment |
-| | |
+| Trilateration | Process of determining absolute or relative locations of points by measurement of distances, using the geometry of circles, spheres or triangles.  |
+| Ultrasonic Sensor | Instrument that measures the distance to an object using ultrasonic sound waves. |
+| Microcontroller | Control device which incorporates a microprocessor. |
+| Technician | Person employed to look after technical equipment or do practical work. |
+| User | Person who can use the system. |
 
 ## 1.4 Overview of the Document
 --
