@@ -56,7 +56,28 @@ Another important aspect for this project. The measurement must be very accurate
 
 ## 2.3 Functional Requirements 
 ### 2.3.1 
---
 
-### 2.3.2    
--- 
+Diagram:
+![Figure 1: User Use Case](https://ibb.co/s2LCWGg)
+
+Brief Description:
+
+As shown in Figure 1, there are only one user. The user can create an object position by moving the object at hand.
+
+### 2.3.2  
+
+Diagram:  
+![Figure 2: Developer or Technician User Case](https://ibb.co/BVkZT7g)
+
+Brief Description:
+
+As shown in Figure 2, there are 4 functions that can be usable only by developer or technician. Developer or technician can deploy sensors, visualize of received data, maintenance and repair system.
+
+### 2.3.3  
+
+Diagram:  
+![Figure 3: Sensor and Microcontroller Use Case](https://ibb.co/Xtyv04q)
+
+Brief Description:
+
+As shown in Figure 3, there are 2 functions that can be usable only by sensor and 5 functions that can be usable only by microcontroller. 
