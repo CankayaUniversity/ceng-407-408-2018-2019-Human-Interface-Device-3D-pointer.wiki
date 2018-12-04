@@ -60,7 +60,7 @@ Another important aspect for this project. The measurement must be very accurate
 ### 2.3.1 
 
 Diagram:
-![Figure 1: User Use Case](ceng-407-408-Human-Interface-Device-3D-pointer/src/ActorUML.PNG)
+![Figure 1: User Use Case](https://github.com/CankayaUniversity/ceng-407-408-Human-Interface-Device-3D-pointer/blob/master/src/ActorUML.PNG)
 
 Brief Description:
 
@@ -69,7 +69,7 @@ As shown in Figure 1, there are only one user. The user can create an object pos
 ### 2.3.2  
 
 Diagram:  
-![Figure 2: Developer or Technician User Case](https://ibb.co/BVkZT7g)
+![Figure 2: Developer or Technician User Case](https://github.com/CankayaUniversity/ceng-407-408-Human-Interface-Device-3D-pointer/blob/master/src/DeveloperUML.PNG)
 
 Brief Description:
 
@@ -78,7 +78,7 @@ As shown in Figure 2, there are 4 functions that can be usable only by developer
 ### 2.3.3  
 
 Diagram:  
-![Figure 3: Sensor and Microcontroller Use Case](https://ibb.co/Xtyv04q)
+![Figure 3: Sensor and Microcontroller Use Case](https://github.com/CankayaUniversity/ceng-407-408-Human-Interface-Device-3D-pointer/blob/master/src/DeveloperUML.PNG)
 
 Brief Description:
 
