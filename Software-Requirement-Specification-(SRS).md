@@ -1,21 +1,20 @@
 1. Introduction
-1.1 Purpose
-1.2 Scope of Project
-1.3 Glossary
-1.4 Overview of the Document
-2. Requirements Specification 
-2.1 Required Technologies
-2.1.1 Trilateration Methodology
-2.1.2 Sensors
-2.2 Nonfunctional Requirements 
-2.2.1 Performance 
-2.2.2 Accuracy 
-2.2.3 Availability 
-2.3 Functional Requirements 
-2.3.1 User Use Case
-2.3.2 Developer or Technician User Case
-2.3.3 Sensor and Microcontroller Use Case
-
+   1. Purpose
+   1. Scope of Project
+   1. Glossary
+   1. Overview of the Document
+1. Requirements Specification 
+   1. Required Technologies
+      1. Trilateration Methodology
+      1. Sensors
+1. Nonfunctional Requirements 
+   1. Performance 
+   1. Accuracy 
+   1. Availability 
+1. Functional Requirements 
+   1. User Use Case
+   1. Developer or Technician User Case
+   1. Sensor and Microcontroller Use Case
 
 
 # 1. Introduction 
