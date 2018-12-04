@@ -61,7 +61,7 @@ Another important aspect for this project. The measurement must be very accurate
 ### 2.3.1 
 
 Diagram:
-![Figure 1: User Use Case](https://ibb.co/s2LCWGg)
+![Figure 1: User Use Case](ceng-407-408-Human-Interface-Device-3D-pointer/src/ActorUML.PNG)
 
 Brief Description:
 
