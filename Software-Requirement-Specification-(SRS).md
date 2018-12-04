@@ -7,14 +7,14 @@
    1. Required Technologies
       1. Trilateration Methodology
       1. Sensors
-1. Nonfunctional Requirements 
-   1. Performance 
-   1. Accuracy 
-   1. Availability 
-1. Functional Requirements 
-   1. User Use Case
-   1. Developer or Technician User Case
-   1. Sensor and Microcontroller Use Case
+   1. Nonfunctional Requirements 
+      1. Performance 
+      1. Accuracy 
+      1. Availability 
+   1. Functional Requirements 
+      1. User Use Case
+      1. Developer or Technician User Case
+      1. Sensor and Microcontroller Use Case
 
 
 # 1. Introduction 
