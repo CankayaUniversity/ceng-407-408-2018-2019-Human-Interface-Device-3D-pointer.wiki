@@ -78,7 +78,7 @@ As shown in Figure 2, there are 4 functions that can be usable only by developer
 ### 2.3.3  
 
 Diagram:  
-![Figure 3: Sensor and Microcontroller Use Case](https://github.com/CankayaUniversity/ceng-407-408-Human-Interface-Device-3D-pointer/blob/master/src/DeveloperUML.PNG)
+![Figure 3: Sensor and Microcontroller Use Case](https://github.com/CankayaUniversity/ceng-407-408-Human-Interface-Device-3D-pointer/blob/master/src/SensorUML.PNG)
 
 Brief Description:
 
