@@ -153,7 +153,7 @@ Design entities: Design entities are user and actions of the application. Below 
 
 ![Figure 1: Moving Object Use Case](https://github.com/CankayaUniversity/ceng-407-408-Human-Interface-Device-3D-pointer/blob/master/src/SDD1.png)
 
-Figure 1: Moving Object Case Diagram
+Figure 1: Moving Object Use Case Diagram
 
 | Term | Definition |
 | :--- | :--- |
@@ -167,3 +167,79 @@ Figure 1: Moving Object Case Diagram
 | Pre-Condition | The user must recognize the system and learn to use it. |
 | Post-Condition | User will use the system and he/she can see output. |
 | Assumptions | System installation and connections must be completed. |
+
+#### 5.2.2.2. Maintanence
+
+![Figure 2: Maintanence Use Case](https://github.com/CankayaUniversity/ceng-407-408-Human-Interface-Device-3D-pointer/blob/master/src/SDD2.png)
+
+Figure 2: Maintanence Use Case Diagram
+
+| Term | Definition |
+| :--- | :--- |
+| Use Case Number | 2 |
+| Use Case | Maintanence |
+| Summary |  |
+| Actor | Technician/Developer |
+| Trigger |  |
+| Primary Scenario |  |
+| Exceptional Scenario | |
+| Pre-Condition |  |
+| Post-Condition |  |
+| Assumptions |  |
+
+#### 5.2.2.3. Repair
+
+![Figure 3: Repair Use Case](https://github.com/CankayaUniversity/ceng-407-408-Human-Interface-Device-3D-pointer/blob/master/src/SDD3.png)
+
+Figure 3: Repair Use Case Diagram
+
+| Term | Definition |
+| :--- | :--- |
+| Use Case Number | 3 |
+| Use Case | Repair |
+| Summary |  |
+| Actor | Technician/Developer |
+| Trigger |  |
+| Primary Scenario |  |
+| Exceptional Scenario | |
+| Pre-Condition |  |
+| Post-Condition |  |
+| Assumptions |  |
+
+#### 5.2.2.4. Visualization
+
+![Figure 4: Visualization Use Case](https://github.com/CankayaUniversity/ceng-407-408-Human-Interface-Device-3D-pointer/blob/master/src/SDD4.png)
+
+Figure 4: Repair Use Case Diagram
+
+| Term | Definition |
+| :--- | :--- |
+| Use Case Number | 4 |
+| Use Case | Visualization |
+| Summary |  |
+| Actor | Technician/Developer |
+| Trigger |  |
+| Primary Scenario |  |
+| Exceptional Scenario | |
+| Pre-Condition |  |
+| Post-Condition |  |
+| Assumptions |  |
+
+#### 5.2.2.5. Deploying Sensor
+
+![Figure 5: Deploying Sensor Use Case](https://github.com/CankayaUniversity/ceng-407-408-Human-Interface-Device-3D-pointer/blob/master/src/SDD4.png)
+
+Figure 5: Deploying Sensor Use Case Diagram
+
+| Term | Definition |
+| :--- | :--- |
+| Use Case Number | 5 |
+| Use Case | Deploying Sensor |
+| Summary |  |
+| Actor | Technician/Developer |
+| Trigger |  |
+| Primary Scenario |  |
+| Exceptional Scenario | |
+| Pre-Condition |  |
+| Post-Condition |  |
+| Assumptions |  |
