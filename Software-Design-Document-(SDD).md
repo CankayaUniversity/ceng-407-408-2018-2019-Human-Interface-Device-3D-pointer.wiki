@@ -178,14 +178,14 @@ Figure 2: Maintanence Use Case Diagram
 | :--- | :--- |
 | Use Case Number | 2 |
 | Use Case | Maintanence |
-| Summary |  |
+| Summary | If there is a problem, the system is repaired. |
 | Actor | Technician/Developer |
-| Trigger |  |
-| Primary Scenario |  |
-| Exceptional Scenario | |
-| Pre-Condition |  |
-| Post-Condition |  |
-| Assumptions |  |
+| Trigger | HID Device |
+| Primary Scenario | Developer or technician, by examining and controlling device and system, on the system can perform  replenishing, uprageds or diagnostic operations. |
+| Exceptional Scenario | * No fault found. * There is no development available. |
+| Pre-Condition | Technician or developer, identify problems or decide what needs to be improved. |
+| Post-Condition | The problems should be resolved and the system should be running smoothly. |
+| Assumptions | Solutions must eliminate all problems. |
 
 #### 5.2.2.3. Repair
 
@@ -197,14 +197,14 @@ Figure 3: Repair Use Case Diagram
 | :--- | :--- |
 | Use Case Number | 3 |
 | Use Case | Repair |
-| Summary |  |
+| Summary | Correction of system problems. |
 | Actor | Technician/Developer |
-| Trigger |  |
-| Primary Scenario |  |
-| Exceptional Scenario | |
-| Pre-Condition |  |
-| Post-Condition |  |
-| Assumptions |  |
+| Trigger | HID Device |
+| Primary Scenario | If there is a systematic problem, the technician will repair it. |
+| Exceptional Scenario | * No fault found. |
+| Pre-Condition | The technician or developer identifies and examines system problems. |
+| Post-Condition | System problems are solved and run smoothly. |
+| Assumptions | Solutions must eliminate all problems. |
 
 #### 5.2.2.4. Visualization
 
@@ -216,14 +216,14 @@ Figure 4: Repair Use Case Diagram
 | :--- | :--- |
 | Use Case Number | 4 |
 | Use Case | Visualization |
-| Summary |  |
+| Summary | The system data is processed to give an output. |
 | Actor | Technician/Developer |
-| Trigger |  |
-| Primary Scenario |  |
-| Exceptional Scenario | |
-| Pre-Condition |  |
-| Post-Condition |  |
-| Assumptions |  |
+| Trigger | HID Device |
+| Primary Scenario | An object to run the system, giving an output to the screen. |
+| Exceptional Scenario | * Output did not display. |
+| Pre-Condition | The system must be run using an object. |
+| Post-Condition | The output should appear on the screen. |
+| Assumptions | Output is displayed on the screen as fluent. |
 
 #### 5.2.2.5. Deploying Sensor
 
@@ -235,11 +235,11 @@ Figure 5: Deploying Sensor Use Case Diagram
 | :--- | :--- |
 | Use Case Number | 5 |
 | Use Case | Deploying Sensor |
-| Summary |  |
+| Summary | Locating sensors in a location where the system will run smoothly. |
 | Actor | Technician/Developer |
-| Trigger |  |
-| Primary Scenario |  |
-| Exceptional Scenario | |
-| Pre-Condition |  |
-| Post-Condition |  |
-| Assumptions |  |
+| Trigger | HID Device |
+| Primary Scenario | Developer or technician, by examining and controlling device and system, on the system can perform  replenishing, uprageds or diagnostic operations. |
+| Exceptional Scenario | * Sensor failure * Misplace |
+| Pre-Condition | Technician must have sufficient knowledge about working principles of systems and sensors. |
+| Post-Condition | System should be running smoothly. |
+| Assumptions | Correct positioning of the sensors and smooth operation of the system. |
