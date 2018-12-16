@@ -93,25 +93,31 @@ In HID, design stakeholders are the developer team of HID and their advisors. Ou
 
 Representing the diagrams of view, UML is used. Design views of this SDD are design rational, contextual, composition, interface, logical and interaction views. These design views are governed by design viewpoints that are explained in section 5.
 
-## 4.5 Design Elements
+## 4.5. Design Elements
 
 The main design elements are entities, attributes and some other member associated with communication and relations between modules and user of our project. These main design elements are defined inside the related viewpoints in detail in section 5.
 
-### 4.5.1
-
-#### 4.5.1.1 I/O Handling Component
+### 4.5.1. I/O Handling Component
 
 Users make their connections all of components of wHere through I/O handling component.
 
-#### 4.5.1.2 PROGRAMMING LANGUAGE
+### 4.5.1. PROGRAMMING LANGUAGE
 
 Arduino language is merely a set of C/C++ functions that can be called from your code. Your sketch undergoes minor changes (e.g. automatic generation of function prototypes) and then is passed directly to a C/C++ compiler (avr-g++). The application will be implemented in C/C++ and it will use Ardunio.
 
-#### 4.5.1.3 Design Constraints 
+### 4.5.1. Design Constraints 
 
 * Software must be implemented imperative and it must be reusable.
 * System must be formed of accessible and they should be implemented separate and understandable.
 * Application codes are developed in arduino.
 * Method should help modularity, security and adaptability of the software.
+
+## 4.6. Design Overlays
+
+In HID, simplicity, maintainability and intelligibility are main factors to determine design choices. Considering new features which are probably added the software in the future, wHere is designed with this vision. Therefore developers of HID document all development process and we put their comments into their code, so a person who do not have any idea about HID can understand the system and they can add new features or modify old features easily in the future.
+
+## 4.7. Design Languages
+
+In this project, Unified Modeling Language (UML) is selected as a part of design viewpoint and it will be used for clarifying design viewpoints.
 
 
