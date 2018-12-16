@@ -155,14 +155,13 @@ Design entities: Design entities are user and actions of the application. Below 
 
 Figure 1: Moving Object Case Diagram
 
-| Term | Definition |
-| :--- | :--- |
 | Use Case Number | 1 |
 | Use Case | Moving Object |
 | Summary | User can create an object position by moving the object at hand. |
 | Actor | User |
 | Trigger | Object |
 | Primary Scenario | The user should receive an object of her/his choice and have that object at any point in the area of the system. |
-| Exceptional Scenario | 1.	No object found.
-2.	Object size insufficient. |
-
+| Exceptional Scenario | * No object found. * 2. Object size insufficient.|
+| Pre-Condition | The user must recognize the system and learn to use it. |
+| Post-Condition | User will use the system and he/she can see output. |
+| Assumptions | System installation and connections must be completed. |
