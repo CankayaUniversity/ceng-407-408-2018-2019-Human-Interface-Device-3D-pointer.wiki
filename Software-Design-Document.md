@@ -155,6 +155,8 @@ Design entities: Design entities are user and actions of the application. Below 
 
 Figure 1: Moving Object Case Diagram
 
+| Term | Definition |
+| :--- | :--- |
 | Use Case Number | 1 |
 | Use Case | Moving Object |
 | Summary | User can create an object position by moving the object at hand. |
