@@ -10,21 +10,20 @@ It’s an 3D positioning application which means that users need some sensors fo
 This document aims to describe and visualize the design and architecture of wHere by using different viewpoints and describe the software system which is structured to meet the needs specified in SRS document. This document will be the primary reference for the implementation phase.
 Topics covered include the following:
 
-•	Class hierarchies and interactions
-•	Data flow and design
-•	Algorithmic models
-•	Design constraints and restrictions
-•	User interface design
-•	Design Concerns
-•	Design Elements
-•	Example Languages
+* Class hierarchies and interactions
+* Data flow and design
+* Design constraints and restrictions
+* Design Concerns
+* Design Elements
+* Example Languages
 
 In short, this document is meant to equip the reader with a solid understanding of the inner workings of Human Interface Device system.
 
 ## 1.3 Intended Audience
 The Software Description document is intended for:
-•Developers: by using the SDD, developers can easily understand the software and it helps developers to improve the current project features or add new features to existing system.
-•Testers: by using the SDD, testers can find some bugs for their testing strategy. Instead of searching whole software program, testers can examine SDD.
-•Users: by using the SDD, users can easily understand how to use the software. 
+
+* Developers: by using the SDD, developers can easily understand the software and it helps developers to improve the current project features or add new features to existing system.
+* Testers: by using the SDD, testers can find some bugs for their testing strategy. Instead of searching whole software program, testers can examine SDD.
+* Users: by using the SDD, users can easily understand how to use the software. 
 
 In this project our users can be anyone who uses HID application.
