@@ -101,11 +101,11 @@ The main design elements are entities, attributes and some other member associat
 
 Users make their connections all of components of wHere through I/O handling component.
 
-### 4.5.1. PROGRAMMING LANGUAGE
+### 4.5.2. Programming Language
 
 Arduino language is merely a set of C/C++ functions that can be called from your code. Your sketch undergoes minor changes (e.g. automatic generation of function prototypes) and then is passed directly to a C/C++ compiler (avr-g++). The application will be implemented in C/C++ and it will use Ardunio.
 
-### 4.5.1. Design Constraints 
+### 4.5.3. Design Constraints 
 
 * Software must be implemented imperative and it must be reusable.
 * System must be formed of accessible and they should be implemented separate and understandable.
@@ -120,4 +120,39 @@ In HID, simplicity, maintainability and intelligibility are main factors to dete
 
 In this project, Unified Modeling Language (UML) is selected as a part of design viewpoint and it will be used for clarifying design viewpoints.
 
+# 5. Design Viewpoints
+
+## 5.1. Introduction
+
+In this part, the viewpoints of theHID  is explained in detail. During this section, UML diagrams will be used to increase understandability. This section will explain thirteen main design viewpoint in detail.
+
+Context viewpoint
+Composition viewpoint
+Logical viewpoint
+Dependency viewpoint
+Information viewpoint
+Patterns use viewpoint
+Interface viewpoint
+Structure viewpoint
+Interaction viewpoint
+State dynamics viewpoint
+Algorithm viewpoint
+Resource viewpoint
+
+## 5.2. Context Viewpoint
+
+### 5.2.1. Design Concerns
+
+There are one main service category concerning to our system which is User. Users are people who will use the system. They are going to interact with different clients of the final product.
+
+### 5.2.2. Design Elements
+
+Design entities: Design entities are user and actions of the application. Below diagram, use- case diagram with all functions can be seen.
+
+#### 5.2.2.1 Moving Object
+
+![Figure 1: Moving Object Use Case](https://github.com/CankayaUniversity/ceng-407-408-Human-Interface-Device-3D-pointer/blob/master/src/SDD1.png)
+
+| Term | Definition |
+| :--- | :--- |
 
