@@ -16,7 +16,7 @@ In this project, we will try to find a 3D position on the computer by using the 
 * [Software Requirements Specification (SRS)](https://github.com/CankayaUniversity/ceng-407-408-Human-Interface-Device-3D-pointer/wiki/Software-Requirement-Specification-(SRS))
 * [Website](http://htmlpreview.github.io/?https://github.com/CankayaUniversity/ceng-407-408-Human-Interface-Device-3D-pointer/blob/master/Webpage%20Template/index.html)
 * [Software Design Document (SDD)](https://github.com/CankayaUniversity/ceng-407-408-Human-Interface-Device-3D-pointer/wiki/Software-Design-Document-(SDD))
-* Project Report
+* [Project Report](https://github.com/CankayaUniversity/ceng-407-408-Human-Interface-Device-3D-pointer/wiki/Project-Report)Project Report
 * Project Presentation
 
 
