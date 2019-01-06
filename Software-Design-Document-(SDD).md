@@ -1,5 +1,5 @@
 # 1. Overview
-This document contains the software design  descriptions for  Human Interface Device using 3D pointer project. This document provides the details of how the wHere software should be built. The details are represented by using graphical notations such as viewpoints, use case models, sequence diagrams, class diagrams, object behavior models and other supporting design information.
+This document contains the software design  descriptions for  Human Interface Device using 3D pointer project. This document provides the details of how the HID software should be built. The details are represented by using graphical notations such as viewpoints, use case models, sequence diagrams, class diagrams, object behavior models and other supporting design information.
 
 ## 1.1. Scope
 Our project HID is an 3D positioning project. HID is a system built on determining the locations of objects. System provides users to determine the location of the object to a specific location. There are many projects using positioning, especially gps systems, techniques that are used in many fields, but our project provides a data by analyzing the positions by means of the trilateration method. 
@@ -103,7 +103,7 @@ Users make their connections all of components of wHere through I/O handling com
 
 ### 4.5.2. Programming Language
 
-Arduino language is merely a set of C/C++ functions that can be called from your code. Your sketch undergoes minor changes (e.g. automatic generation of function prototypes) and then is passed directly to a C/C++ compiler (avr-g++). The application will be implemented in C/C++ and it will use Ardunio.
+Arduino language is merely a set of C/C++ functions that can be called from your code. Your sketch undergoes minor changes (e.g. automatic generation of function prototypes) and then is passed directly to a C/C++ compiler. The application will be implemented in C/C++ and it will use Ardunio.
 
 ### 4.5.3. Design Constraints 
 
