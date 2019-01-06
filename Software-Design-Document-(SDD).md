@@ -7,7 +7,7 @@ Our project HID is an 3D positioning project. HID is a system built on determini
 It’s an 3D positioning application which means that users need some sensors for this purpose. Users can easily use the system because the system positions itself and gives a 3D output to the screen. All the user has to do is to place the object in his or her hand at any point within the system frame where the sensors are located.
 
 ## 1.2. Purpose
-This document aims to describe and visualize the design and architecture of wHere by using different viewpoints and describe the software system which is structured to meet the needs specified in SRS document. This document will be the primary reference for the implementation phase.
+This document aims to describe and visualize the design and architecture of HID by using different viewpoints and describe the software system which is structured to meet the needs specified in SRS document. This document will be the primary reference for the implementation phase.
 Topics covered include the following:
 
 * Class hierarchies and interactions
