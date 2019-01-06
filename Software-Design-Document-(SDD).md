@@ -227,7 +227,7 @@ Figure 4: Repair Use Case Diagram
 
 #### 5.2.2.5. Deploying Sensor
 
-![Figure 5: Deploying Sensor Use Case](https://github.com/CankayaUniversity/ceng-407-408-Human-Interface-Device-3D-pointer/blob/master/src/SDD4.png)
+![Figure 5: Deploying Sensor Use Case](https://github.com/CankayaUniversity/ceng-407-408-Human-Interface-Device-3D-pointer/blob/master/src/SDD5.png)
 
 Figure 5: Deploying Sensor Use Case Diagram
 
