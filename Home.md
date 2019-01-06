@@ -24,5 +24,6 @@ In this project, we will try to find a 3D position on the computer by using the 
 
 ### Team Members
 * Arzu Karataş
-* Metehan Göksel Kurtulan
 * Göktürk Bilgetürk
+* Metehan Göksel Kurtulan
+
