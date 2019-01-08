@@ -11,7 +11,7 @@ In this project, we will try to find a 3D position on the computer by using the 
 
 ### This wiki page includes:
 
-* [Project Work Plan](https://docs.google.com/spreadsheets/d/1SC6b165DpLLNHP7oPMC_Qz50Owqk-QKSHiy_jArfHoo/edit?usp=sharing)
+* [Project Work Plan](https://docs.google.com/spreadsheets/d/1FME9gai_DRPvaTGQ7JpBGHqwuRs8KyA7SJnvtGL0pzI/edit#gid=2029445627)
 * [Literature Review](https://github.com/CankayaUniversity/ceng-407-408-Human-Interface-Device-3D-pointer/wiki/Literature-Review)
 * [Software Requirements Specification (SRS)](https://github.com/CankayaUniversity/ceng-407-408-Human-Interface-Device-3D-pointer/wiki/Software-Requirement-Specification-(SRS))
 * [Website](http://htmlpreview.github.io/?https://github.com/CankayaUniversity/ceng-407-408-Human-Interface-Device-3D-pointer/blob/master/Webpage%20Template/index.html)
