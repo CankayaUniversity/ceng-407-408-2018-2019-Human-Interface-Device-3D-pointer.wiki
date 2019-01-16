@@ -17,13 +17,16 @@ In this project, we will try to find a 3D position on the computer by using the 
 * [Website](http://htmlpreview.github.io/?https://github.com/CankayaUniversity/ceng-407-408-Human-Interface-Device-3D-pointer/blob/master/Webpage%20Template/index.html)
 * [Software Design Document (SDD)](https://github.com/CankayaUniversity/ceng-407-408-Human-Interface-Device-3D-pointer/wiki/Software-Design-Document-(SDD))
 * [Project Report](https://github.com/CankayaUniversity/ceng-407-408-Human-Interface-Device-3D-pointer/blob/master/HumanInterfaceDeviceProjectReportV1.pdf)
-* Project Presentation
+* [Project Presentation](https://github.com/CankayaUniversity/ceng-407-408-Human-Interface-Device-3D-pointer/src/407Presentation.pdf)
 
+      
 
 ***
 
 ### Team Members
-* Arzu Karataş
-* Göktürk Bilgetürk
-* Metehan Göksel Kurtulan
+Arzu Karataş
+Göktürk Bilgetürk
+Metehan Göksel Kurtulan
+### Advisor
+Faris Serdar TAŞEL
 
