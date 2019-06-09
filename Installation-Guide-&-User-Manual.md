@@ -1,8 +1,8 @@
 # Installation Guide & User Manual
 ## System Requirements
 
-• Windows 7 SP1 or higher.
-• macOS (10.10 Yosemite or higher).
+* Windows 7 SP1 or higher.
+*macOS (10.10 Yosemite or higher).
 • 32-bit or 64-bit architecture
 • A modern CPU is recommended for performance reasons.
 • Graphics Card with enough resolution and refresh rate.
