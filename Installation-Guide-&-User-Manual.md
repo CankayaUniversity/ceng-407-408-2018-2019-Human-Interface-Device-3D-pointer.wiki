@@ -2,11 +2,11 @@
 ## System Requirements
 
 * Windows 7 SP1 or higher.
-*macOS (10.10 Yosemite or higher).
-• 32-bit or 64-bit architecture
-• A modern CPU is recommended for performance reasons.
-• Graphics Card with enough resolution and refresh rate.
-• Visual Studio 2012 or higher should be installed on computer to compile and run the project.
+* macOS (10.10 Yosemite or higher).
+* 32-bit or 64-bit architecture
+* A modern CPU is recommended for performance reasons.
+* Graphics Card with enough resolution and refresh rate.
+* Visual Studio 2012 or higher should be installed on computer to compile and run the project.
 
 ## 2. Connectioning
 • Make all necessary connection, as seen Figure 1.
@@ -15,9 +15,9 @@
 ![Figure 1: System and Connection](https://github.com/CankayaUniversity/ceng-407-408-Human-Interface-Device-3D-pointer/blob/master/src/Manual1.png)
 
 ## 3. Uploading Code to Arduino
-• Open a web browser.
-• After the browser is opened, open [Arduino Editor](https://create.arduino.cc/) 
-• Click the Arduino Web Editor, as seen figure 2.
+* Open a web browser.
+* After the browser is opened, open [Arduino Editor](https://create.arduino.cc/) 
+* Click the Arduino Web Editor, as seen figure 2.
 
 ![Figure 2: Arduino Home Page](https://github.com/CankayaUniversity/ceng-407-408-Human-Interface-Device-3D-pointer/blob/master/src/Manual2.png)
 
