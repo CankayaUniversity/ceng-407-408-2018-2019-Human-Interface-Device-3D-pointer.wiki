@@ -1,5 +1,8 @@
-# Installation Guide & User Manual
+# Human Interface Device: 3D Pointer 
 
+Human Interface Device is a system that calculates the position data obtained with ultrasonic sensors using Arduino and visualizes them in 3D as a result of C#.
+
+# Installation Guide & User Manual
 ## 1. System Requirements
 
 * Windows 7 SP1 or higher.
