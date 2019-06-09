@@ -6,11 +6,11 @@
 * 32-bit or 64-bit architecture
 * A modern CPU is recommended for performance reasons.
 * Graphics Card with enough resolution and refresh rate.
-* Visual Studio 2012 or higher should be installed on computer to compile and run the project.
+* [Visual Studio](https://visualstudio.microsoft.com/tr/downloads/?rr=https%3A%2F%2Fwww.google.com%2F) 2012 or higher should be installed on computer to compile and run the project.
 
 ## 2. Connectioning
-• Make all necessary connection, as seen Figure 1.
-• Connect Arduino with all connections to computer with a cable.
+* Make all necessary connection, as seen Figure 1.
+* Connect Arduino with all connections to computer with a cable.
 
 ![Figure 1: System and Connection](https://github.com/CankayaUniversity/ceng-407-408-Human-Interface-Device-3D-pointer/blob/master/src/Manual1.png)
 
