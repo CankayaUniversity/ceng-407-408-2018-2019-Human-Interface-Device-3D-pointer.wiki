@@ -21,21 +21,21 @@
 
 ![Figure 2: Arduino Home Page](https://github.com/CankayaUniversity/ceng-407-408-Human-Interface-Device-3D-pointer/blob/master/src/Manual2.png)
 
-• Paste the [Arduino code of project](https://github.com/CankayaUniversity/ceng-407-408-Human-Interface-Device-3D-pointer/blob/master/Final%20Version/Arduino%20Final%20Edition).
-• Click Upload and Save button, as seen figure 3.
+* Paste the [Arduino code of project](https://github.com/CankayaUniversity/ceng-407-408-Human-Interface-Device-3D-pointer/blob/master/Final%20Version/Arduino%20Final%20Edition).
+* Click Upload and Save button, as seen figure 3.
 
 ![Figure 3: Arduino Editor](https://github.com/CankayaUniversity/ceng-407-408-Human-Interface-Device-3D-pointer/blob/master/src/Manual3.png)
 
 ## 4. Opening the Project in Visual Studio
 
-• Open Visual Studio.
-• When Visual Studio is opened, click Open Project and then choose the [sr04_3d](https://github.com/CankayaUniversity/ceng-407-408-Human-Interface-Device-3D-pointer/tree/master/Final%20Version/sr04_3d) folder from the downloaded project folder.
-• After the project is opened in Visual Studio, click Run button.
-• When the Main Window is opened, select the port from drop down list and click the Connect button as seen figure 4.
+* Open Visual Studio.
+* When Visual Studio is opened, click Open Project and then choose the [sr04_3d](https://github.com/CankayaUniversity/ceng-407-408-Human-Interface-Device-3D-pointer/tree/master/Final%20Version/sr04_3d) folder from the downloaded project folder.
+* After the project is opened in Visual Studio, click Run button.
+* When the Main Window is opened, select the port from drop down list and click the Connect button as seen figure 4.
 
-![Figure 4: Main Window](https://github.com/CankayaUniversity/ceng-407-408-Human-Interface-Device-3D-pointer/blob/master/src/Manual4.png)
+![Figure 4: Main Window](https://github.com/CankayaUniversity/ceng-407-408-Human-Interface-Device-3D-pointer/blob/master/src/Manual4.PNG)
 
-• Then program is built and run. It can be seen the screen, as seen figure 5.
+* Then program is built and run. It can be seen the screen, as seen figure 5.
 
 ![Figure 5: Final Screen](https://github.com/CankayaUniversity/ceng-407-408-Human-Interface-Device-3D-pointer/blob/master/src/Manual5.png)
 
