@@ -1,5 +1,6 @@
 # Installation Guide & User Manual
-## System Requirements
+
+## 1. System Requirements
 
 * Windows 7 SP1 or higher.
 * macOS (10.10 Yosemite or higher).
