@@ -1,5 +1,5 @@
-#Installation Guide & User Manual
-##System Requirements
+# Installation Guide & User Manual
+## System Requirements
 
 • Windows 7 SP1 or higher.
 • macOS (10.10 Yosemite or higher).
@@ -8,13 +8,13 @@
 • Graphics Card with enough resolution and refresh rate.
 • Visual Studio 2012 or higher should be installed on computer to compile and run the project.
 
-##2. Connectioning
+## 2. Connectioning
 • Make all necessary connection, as seen Figure 1.
 • Connect Arduino with all connections to computer with a cable.
 
 ![Figure 1: System and Connection](https://github.com/CankayaUniversity/ceng-407-408-Human-Interface-Device-3D-pointer/blob/master/src/Manual1.png)
 
-##3. Uploading Code to Arduino
+## 3. Uploading Code to Arduino
 • Open a web browser.
 • After the browser is opened, open [Arduino Editor](https://create.arduino.cc/) 
 • Click the Arduino Web Editor, as seen figure 2.
@@ -26,7 +26,7 @@
 
 ![Figure 3: Arduino Editor](https://github.com/CankayaUniversity/ceng-407-408-Human-Interface-Device-3D-pointer/blob/master/src/Manual3.png)
 
-##4. Opening the Project in Visual Studio
+## 4. Opening the Project in Visual Studio
 
 • Open Visual Studio.
 • When Visual Studio is opened, click Open Project and then choose the [sr04_3d](https://github.com/CankayaUniversity/ceng-407-408-Human-Interface-Device-3D-pointer/tree/master/Final%20Version/sr04_3d) folder from the downloaded project folder.
