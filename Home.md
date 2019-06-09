@@ -20,9 +20,7 @@ In this project, we will try to find a 3D position on the computer by using the 
 * [Project Presentation - 407](https://github.com/CankayaUniversity/ceng-407-408-Human-Interface-Device-3D-pointer/src/407Presentation.pdf)
 * [Test Plan](https://github.com/CankayaUniversity/ceng-407-408-Human-Interface-Device-3D-pointer/blob/master/Test%20Plan.pdf)
 * [Demo Video](https://www.youtube.com/watch?v=8qSm6_ezLmo&t=108s)
-* [User Manual]
-* [Installation Guide]
-
+* [Installation Guide & User Manual](https://github.com/CankayaUniversity/ceng-407-408-Human-Interface-Device-3D-pointer/wiki/Installation-Guide-&-User-Manual)
 
       
 
