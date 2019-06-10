@@ -2,17 +2,7 @@
 
 In this project, we will try to find a 3D position on the computer by using the trilateration methodology used in GPS using Arduino. The main topics we work on are the positioning of the sensors for more accurate results, the programming of the trilateration formula and the processing of the data from the Arduino. When the project is finished, we aim to use in many sectors this device.
 
-***
-### Team Members
-* Arzu Karataş
-* Göktürk Bilgetürk
-* Metehan Göksel Kurtulan
-***
 
-### Advisor
-[Faris Serdar TAŞEL](http://www.cankaya.edu.tr/akademik_birimler/cv/%C3%96%C4%9Fr.G%C3%B6r.Dr.FarisSerdarTA%C5%9EEL.html)
-
-***
 ### This wiki page includes:
 
 * [Project Work Plan](https://docs.google.com/spreadsheets/d/1FME9gai_DRPvaTGQ7JpBGHqwuRs8KyA7SJnvtGL0pzI/edit#gid=2029445627)
@@ -30,4 +20,11 @@ In this project, we will try to find a 3D position on the computer by using the 
 * [Presentation]
       
 ***
+### Team Members
+* Arzu Karataş
+* Göktürk Bilgetürk
+* Metehan Göksel Kurtulan
+
+### Advisor
+[Faris Serdar TAŞEL](http://www.cankaya.edu.tr/akademik_birimler/cv/%C3%96%C4%9Fr.G%C3%B6r.Dr.FarisSerdarTA%C5%9EEL.html)
 
