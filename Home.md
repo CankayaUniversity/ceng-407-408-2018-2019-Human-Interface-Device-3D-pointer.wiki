@@ -21,10 +21,12 @@ In this project, we will try to find a 3D position on the computer by using the 
       
 ***
 ### Team Members
-* Arzu Karataş(https://github.com/arzukaratas)
-* Göktürk Bilgetürk()
-* Metehan Göksel Kurtulan()
+* [Arzu Karataş](https://github.com/arzukaratas)
+* [Göktürk Bilgetürk](https://github.com/gbilgeturk)
+* [Metehan Göksel Kurtulan](https://github.com/mkurtt)
+
 ![Figure 1: System and Connection](https://github.com/CankayaUniversity/ceng-407-408-Human-Interface-Device-3D-pointer/blob/master/src/MAGsmall.jpg)
+
 
 ### Advisor
 * [Faris Serdar TAŞEL](http://www.cankaya.edu.tr/akademik_birimler/cv/%C3%96%C4%9Fr.G%C3%B6r.Dr.FarisSerdarTA%C5%9EEL.html)
