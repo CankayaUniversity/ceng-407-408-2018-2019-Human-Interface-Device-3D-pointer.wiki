@@ -10,14 +10,13 @@ In this project, we will try to find a 3D position on the computer by using the 
 * [Software Requirements Specification](https://github.com/CankayaUniversity/ceng-407-408-Human-Interface-Device-3D-pointer/wiki/Software-Requirement-Specification-(SRS))
 * [Software Design Document](https://github.com/CankayaUniversity/ceng-407-408-Human-Interface-Device-3D-pointer/wiki/Software-Design-Document-(SDD))
 * [Test Plan](https://github.com/CankayaUniversity/ceng-407-408-Human-Interface-Device-3D-pointer/blob/master/Test%20Plan.pdf)
-* [Project Presentation - 407](https://github.com/CankayaUniversity/ceng-407-408-Human-Interface-Device-3D-pointer/src/407Presentation.pdf)
-
 * [Web Page](http://htmlpreview.github.io/?https://github.com/CankayaUniversity/ceng-407-408-Human-Interface-Device-3D-pointer/blob/master/Webpage%20Template/index.html)
+* [Presentation](https://github.com/CankayaUniversity/ceng-407-408-Human-Interface-Device-3D-pointer/blob/master/src/Presentation.pdf)
 * [Demo Video](https://www.youtube.com/watch?v=8qSm6_ezLmo&t=108s)
 * [Installation Guide & User Manual](https://github.com/CankayaUniversity/ceng-407-408-Human-Interface-Device-3D-pointer/wiki/Installation-Guide-&-User-Manual)
 * [Project Report](https://github.com/CankayaUniversity/ceng-407-408-Human-Interface-Device-3D-pointer/blob/master/ReportV2.pdf)
 * [Project Poster](https://github.com/CankayaUniversity/ceng-407-408-Human-Interface-Device-3D-pointer/blob/master/Poster.pdf)
-* [Presentation]
+
       
 ***
 ### Team Members
