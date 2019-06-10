@@ -1,6 +1,6 @@
 ### Project Description
 
-In this project, we will try to find a 3D position on the computer by using the trilateration methodology used in GPS using Arduino. The main topics we work on are the positioning of the sensors for more accurate results, the programming of the trilateration formula and the processing of the data from the Arduino. When the project is finished, we aim to use in many sectors this device.
+Human Interface Device:3D Pointer (HID) is an 3D positioning project. HID is a system built on determining the locations of objects. System provides users to determine the location of the object to a specific location. The aim of this study is to transfer the spatial data in real life to the computer in 3D and visualize it in various fields. As a result, this system should be able to calculate the data quickly and accurately in accordance. Human Interface Device is a system that calculates the position data obtained with ultrasonic sensors using Arduino and visualizes them in 3D as a result of C#. The purpose of this project is to transfer the spatial data without using any receiver in general and to perform various studies on the transmitted data.
 
 
 ### This wiki page includes:
